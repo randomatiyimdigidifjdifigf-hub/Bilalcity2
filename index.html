@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#171613" />
+  <title>Bilal — Iron & Oath</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="game-shell" aria-label="Bilal: Iron and Oath">
+    <canvas id="game" aria-label="Game world"></canvas>
+    <div class="vignette"></div>
+    <header class="topline"><span class="brand-mark">B</span><span class="brand-name">BİLAL</span><span class="brand-divider"></span><span id="chapter-label">IRON &amp; OATH</span><button id="sound-button" class="sound-button" aria-label="Toggle sound">♪ <span>SOUND</span></button></header>
+    <section id="hud" class="hud hidden" aria-live="polite">
+      <div class="mission-panel"><div class="eyebrow" id="chapter-number">CHAPTER I · THE FORGE</div><div class="mission-title" id="objective">Speak with Veysel Kalfa</div><div class="mission-note" id="objective-note">The first hammer blows ring through the mist.</div></div>
+      <div class="vitals"><div class="vital-row"><span>VIGOR</span><div class="meter"><i id="health-fill" class="health-fill"></i></div><b id="health-number">100</b></div><div class="vital-row"><span>STAMINA</span><div class="meter"><i id="stamina-fill" class="stamina-fill"></i></div><b id="stamina-number">100</b></div><div class="condition" id="condition">DRY · UNHURT</div></div>
+      <div id="prompt" class="prompt hidden"><kbd>E</kbd><span>INTERACT</span></div>
+    </section>
+    <div id="dialogue" class="dialogue hidden"><div class="speaker" id="speaker">VEYSEL KALFA <span>· FORGEMASTER</span></div><p id="dialogue-line"></p><div class="dialogue-hint">PRESS <kbd>SPACE</kbd> OR <kbd>E</kbd> TO CONTINUE</div></div>
+    <div id="toast" class="toast hidden"></div>
+    <div id="map-label" class="map-label hidden">● <span id="location-name">THE VILLAGE</span></div>
+    <section id="title-screen" class="title-screen">
+      <div class="title-copy"><div class="title-kicker">A TALE OF IRON, DEBT &amp; BLOOD</div><h1>BİLAL</h1><p class="subtitle">IRON &amp; OATH</p><div class="title-rule"><i></i><span>AN INTERACTIVE HISTORICAL TALE</span><i></i></div><p class="intro">A village can be bought with a signature.<br/>A man can be broken by a blade.<br/><em>Neither is as simple as it sounds.</em></p><button id="start-button" class="primary-button">BEGIN THE JOURNEY <span>→</span></button><button id="continue-button" class="text-button hidden">CONTINUE JOURNEY</button><div class="title-controls"><span>WASD <small>MOVE</small></span><span>E <small>INTERACT</small></span><span>CLICK / SPACE <small>STRIKE</small></span><span>SHIFT <small>RUN</small></span></div></div>
+      <div class="title-credit">A GROUNDED TALE OF THE BORDERLANDS <span>·</span> 14TH CENTURY ANATOLIA</div>
+      <button id="how-button" class="how-button">HOW TO PLAY <span>＋</span></button>
+    </section>
+    <div id="how-modal" class="how-modal hidden"><div class="how-card"><button id="close-how" class="close-button">×</button><span class="eyebrow">A WORD BEFORE YOU GO</span><h2>Survive by noticing.</h2><p>Bilal is no hero from a song. Watch the people around you. Walk close and press <b>E</b> to speak, search or listen. Your next lead is marked by a pale gold ring.</p><p><b>WASD / arrows</b> move · <b>Shift</b> run (costs stamina) · <b>Click / Space</b> strike · <b>Q</b> guard · <b>E</b> interact.</p><p>Heavy blows empty your lungs. Guard, step back, and wait for an opening. On a phone, use the on-screen controls.</p><button id="got-it" class="primary-button">I UNDERSTAND <span>→</span></button></div></div>
+    <div id="mobile-controls" class="mobile-controls hidden"><div id="joystick" class="joystick"><div class="stick"></div></div><div class="mobile-actions"><button data-action="guard">GUARD</button><button data-action="attack">STRIKE</button><button data-action="interact">USE</button></div></div>
+    <div id="end-screen" class="end-screen hidden"><div class="end-kicker">THE NIGHT GIVES WAY</div><h2>IRON &amp; OATH</h2><p id="ending-copy">The first light finds a wall still standing.</p><button id="replay-button" class="primary-button">BEGIN AGAIN <span>↻</span></button></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
